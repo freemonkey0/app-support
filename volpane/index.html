@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VolPane · 声格 | Mac Support</title><link rel="stylesheet" href="../site.css">
+<header><a href="../">‹ App Support</a><nav><a href="privacy.html">Privacy · 隐私</a><select id="lang" aria-label="Language"></select></nav></header>
+<main>
+<section id="local" dir="auto"><small>macOS 14.2+</small><h1>VolPane · 声格</h1><p>Control app volume and mute from your menu bar.</p><p>Try Pro for 14 days at no charge. One-time lifetime purchase available.</p><p></p></section>
+<article id="en"><h2>Using VolPane</h2>
+<details open><summary>Where is the mixer?</summary><p>Open VolPane from Applications. Click the three sliders in the menu bar. If the icon is out of view, open VolPane again from Finder or Spotlight.</p></details>
+<details><summary>An app is missing or volume stays unchanged</summary><p>Start playback in that app. In System Settings → Privacy &amp; Security, allow system audio recording for VolPane, then reopen the app. Tabs using the same audio process may appear as one source. Use a supported stereo output.</p></details>
+<details><summary>How do I route an app or recover audio?</summary><p>With Pro, select an output below the app name. Pause private playback before changing devices. A disconnected output can leave sound muted. Reconnect it, select the system output or use Reset Audio in Settings.</p></details>
+<details><summary>How do trials and purchases work?</summary><p>Choose the 14-day trial in the Pro panel to start. It never charges you automatically. Volume and mute stay free. To keep all features, buy once. Use Restore Purchases with the same Apple Account. Restoring does not restart the trial.</p></details></article>
+<article lang="zh-Hans" id="zh"><h2>常见问题</h2>
+<details open><summary>怎么打开调音面板？</summary><p>从「应用程序」打开声格，再点按菜单栏的三根滑杆。若看不到图标，从访达或聚焦搜索再次打开声格。</p></details>
+<details><summary>找不到某个应用，或者调整后没效果？</summary><p>请先在目标应用中播放声音。在「系统设置 → 隐私与安全性」中允许声格录制系统音频，再重新打开声格。使用兼容的立体声设备。共享同一音频进程的浏览器标签页可能会合并显示。</p></details>
+<details><summary>如何选择输出设备或恢复声音？</summary><p>试用或购买 Pro 后，从应用名下方选择设备。切换前请暂停私密内容。设备断连后可能静音等待，请重新连接、改为跟随系统，或前往设置还原音频。</p></details>
+<details><summary>试用何时开始？怎么恢复购买？</summary><p>在 Pro 页面主动开启 14 天试用。到期不自动扣款，音量和静音仍可使用。一次购买可终身解锁。使用原 Apple 账户，在授权页面点「恢复购买」。恢复不会重置试用期。</p></details></article>
+<article><h2>Contact · 反馈问题</h2><p>Include the app version, macOS version and steps to reproduce. Reports are public. Do not include recordings, personal information, receipts or credentials.</p><p lang="zh-Hans">请写明版本和复现步骤。反馈内容公开可见，请勿提交私人信息、录音、购买凭证或账号资料。</p><a href="https://github.com/freemonkey0/app-support/issues/new?title=%5BVolPane%5D%20">Report an issue · 提交反馈 →</a></article></main>
+<footer>VolPane for Mac<a href="privacy.html">Privacy policy · 隐私政策</a></footer>
+<script src="copy.js"></script><script>
+const picker=document.getElementById('lang'), hero=document.getElementById('local');
+for(const code in catalog) picker.add(new Option(new Intl.DisplayNames([code],{type:'language'}).of(code),code));
+function render(){const code=picker.value; hero.lang=code;hero.querySelectorAll('h1,p').forEach((item,i)=>item.textContent=catalog[code][i]);const chinese=code.startsWith('zh');const first=document.getElementById(chinese?'zh':'en');hero.after(first)}
+const locale=navigator.language;picker.value=catalog[locale]?locale:locale.startsWith('zh')?(/Hant|TW|HK|MO/.test(locale)?'zh-Hant':'zh-Hans'):locale.startsWith('pt')?'pt-BR':catalog[locale.split('-')[0]]?locale.split('-')[0]:'en';picker.onchange=render;render()
+</script></html>
