@@ -15,3 +15,8 @@ summary{cursor:pointer;font-weight:600}details{padding:13px 0;border-top:1px sol
 select{max-width:100%;font:inherit;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px;color:inherit}
 .mark{display:inline-block;background:linear-gradient(145deg,#22c5f9,#1151dc);padding:5px 12px;border-radius:11px;color:white;margin-inline-end:10px}
 @media(prefers-color-scheme:dark){:root{color:#f2f6fc;background:#0c1522;--card:#142235;--brand:#83c7ff;--sub:#b9ccdf;--line:#263c57}}
+.contact{border-top:1px solid var(--line);padding-top:16px;margin-top:20px}
+.contact a,bdi,main p a{overflow-wrap:anywhere}
+#contact nav{margin:12px 0 16px;gap:8px 20px}
+#local p{white-space:pre-line}
+#local h1,header nav{overflow-wrap:anywhere;max-width:100%}
